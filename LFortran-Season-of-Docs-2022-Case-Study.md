@@ -75,4 +75,4 @@ The advice to other projects would be to think about the documentation and setup
 
 # Appendix
 
-We would like to thank Tapasweni for working hard as the technical writer for LFortran. We thank Google for supporting this work. We thank MkDocs and Sphinx authors for creating great documentation generators. We thank Sebastian Ehlert for setting up translations in Sphinx and Weblate. We want to thank all LFortran developers and the wider community for supporting this work.
+We would like to thank Tapasweni Pathak for working hard as the technical writer for LFortran. We thank Google for supporting this work. We thank MkDocs and Sphinx authors for creating great documentation generators. We thank Sebastian Ehlert for setting up translations in Sphinx and Weblate. We want to thank all LFortran developers and the wider community for supporting this work.
