@@ -26,7 +26,7 @@ Compilers need to document the implementation details of a programming language 
 
 ## Budget
 
-We have budgeted $5,000 per project, we had two projects (documenting the intrinsic functions and documenting our internal representation). So far we have spent $2,000 on each project. We intend to spend the other $3,000 when we receive the remaining funds.
+We have budgeted $5,000 per project, we had two projects (documenting the intrinsic functions and documenting our internal representation). So far we have spent $2,000 on each project. We intend to spend the other $3,000 per project ($6,000 total) when we receive the remaining funds.
 
 ## Participants
 
