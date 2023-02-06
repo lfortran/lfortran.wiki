@@ -1,1 +1,15 @@
 # LFortran
+
+## GSoC
+
+### 2023
+
+[[GSoC 2023 Ideas]]
+
+### 2022
+
+[GSoC 2022 Ideas](https://gitlab.com/lfortran/lfortran/-/wikis/GSoC%202022%20Ideas)
+
+### 2021
+
+[GSoC 2021 Ideas](https://gitlab.com/lfortran/lfortran/-/wikis/GSoC%202021%20Ideas)
