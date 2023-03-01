@@ -28,24 +28,20 @@ Potential mentors:
 
 # High Priority
 
-## Compile stdlib, fpm, and other Fortran-lang projects
+## Compile benchmarking code written in Fortran with LFortran and improving LFortran's performance on these benchmarks
 
-In this project, the student would work on implementing LFortran features
-toward successfully compiling stdlib, fpm, and other Fortran-lang projects.
+https://benchmarksgame-team.pages.debian.net/benchmarksgame/fastest/fortran.html contains all the benchmark codes written for various problems such as `n-body`, `sepctral norm`, `mandelbrot`. The workflow would involve first doing bug fixes to compile the code (modifying the input code would be okay) with LFortran and producing correct outputs. Then, improving LFortran to perform better or equivalent to other Fortran compilers such as GFortran.
 
-The project can be any one of the following,
+`n-body` already compiles with workarounds with LFortran main. See, https://github.com/lfortran/lfortran/pull/1213. More work needs to be done for other benchmark codes. 
 
-1. Compile with `--symtab-only` mode (Recommended for 18 hours/week sized projects)
-2. Compile with normal `lfortran` i.e., without using any extra flags - `stdlib` already compiles with `--symtab-only` mode (though `stdlib/tests` don't work as of now but other than that everything works). For compiling without any flags, the work is in progress. [This gist](https://gist.github.com/czgdp1807/a4ad276fdb42f6ebb043389427fba635) contains instructions to find out the current state. You can do something similar for `fpm` and other Fortran-lang projects. Note that, it would be good to use a specific commit of `stdlib`, `fpm` through out the project, instead of always using the `master`/`main` branches. (Recommended for 36 hours/week sized projects. For `stdlib` we will consider 18 hours/week sized projects because, `--symtab-only` mode is already working to a great extent).
-3. Adding support to LLVM backend for `stdlib` - This cannot be done without significantly making progress on second idea (i.e., the above point). So, it is recommended for 36 hours/week sized projects.
 
-__Expected outcomes:__ LFortran can build stdlib and fpm.
+__Expected outcomes:__ LFortran can compile as many benchmark codes as possible. Performing better than other compilers would be an additional plus.
 
 __Skills preferred:__ Fortran and C++ programming
 
-__Difficulty:__ intermediate, 350 hours
+__Difficulty:__ intermediate/hard, 350 hours
 
-**Mentors** - Gagandeep Singh (Gitlab - [@czgdp18071](https://gitlab.com/czgdp18071))
+**Mentors** - Gagandeep Singh (Github - [@czgdp1807](https://github.com/czgdp1807))
 
 
 
