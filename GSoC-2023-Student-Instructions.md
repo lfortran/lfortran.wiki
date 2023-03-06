@@ -14,3 +14,4 @@
 **LFortran**
 
 * Gagandeep Singh - [Supporting Arrays and Allocatables in LFortran](https://drive.google.com/file/d/16ITm78vAmUEFs1sHvKkW9nnRuLegLTLr/view?usp=sharing). LaTeX source code - https://github.com/czgdp1807/GSoC2021ProposalSource
+* Thirumalai Shaktivel - [Finish AST generation](https://docs.google.com/document/d/1UIf7zADjQu4jMVkpMzqc3epzezocXVqzuT-egnBeS5c/edit?usp=sharing)
