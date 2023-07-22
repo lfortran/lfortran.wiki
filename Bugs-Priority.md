@@ -1,0 +1,6 @@
+When getting a new code to compile with LFortran, we discover bugs. We can sort them by priority as follows:
+
+* **critical** (blocker): there is no workaround for the bug
+* **high priority**: there is no workaround for the bug in Fortran, one must implement the feature in C and call from C via `bind(c)`
+* **medium priority**: one can workaround the bug in Fortran (for example by rewriting an array operation using explicit loop, or by rewriting an optional argument as a regular argument plus a logical argument)
+* **low priority**: one can workaround the bug in Fortran and the workaround is better than the original (for example if the original feature was not a good fit for the task, for example using the `x = [x, n]` idiom for allocatable arrays, which is slow, and rewriting it to explicit loop with a final copy at the end, which is higher performing); one can consider sending a PR to the original project with the change; the bug is still there and we need to support it, but it's low priority, because even the upstream code might decide not to use this feature.
