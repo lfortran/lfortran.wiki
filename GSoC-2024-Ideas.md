@@ -25,6 +25,7 @@ Potential mentors:
 * Thirumalai Shaktivel
 * Smit Lunagariya
 * Luthfan Lubis
+* Pranav Goswami
 
 # High Priority
 
