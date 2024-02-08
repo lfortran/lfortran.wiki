@@ -48,7 +48,7 @@ __Difficulty:__ intermediate/hard, 350 hours
 
 ## Compiling SciPy with LFortran
 
-Compile all Fortran files in SciPy with LFortran. This project involves making improvements to the fixed form parser in LFortran if needed and then mainly implementing the rest of the semantics that is needed to compile the Fortran files with LFortran.
+Currently LFortran compiles about 60% of all SciPy Fortran packages and can parse all the Fortran source code in SciPy. The goal of this project is to compile the rest of them. This project involves implementing the rest of the semantics that is needed to compile the Fortran files with LFortran.
 
 Being able to compile SciPy with LFortran would make a huge impact on both LFortran and SciPy.
 
