@@ -1,10 +1,8 @@
 # LFortran
 
-## Porting Codes
-
-[[Bugs Priority]]
-
 ## GSoC
+
+[[GSoC 2024 Ideas]]
 
 ### 2023
 
@@ -19,3 +17,7 @@
 ### 2021
 
 [GSoC 2021 Ideas](https://gitlab.com/lfortran/lfortran/-/wikis/GSoC%202021%20Ideas)
+
+## Porting Codes
+
+[[Bugs Priority]]
