@@ -87,6 +87,24 @@ __Difficulty:__ intermediate, 350 hours
 
 __Mentors:__ Ondřej Čertík ([@certik](https://github.com/certik))
 
+## Other High Priority Ideas
+
+* https://github.com/lfortran/lfortran/issues/3279
+* Finish all intrinsic functions
+* Improve these high level language backends:
+  * ASR -> Fortran
+  * ASR -> Python
+  * ASR -> C / C++
+  * ASR -> WASM
+* Performance work
+* GPU offloading
+* Compiling any 3rd party code, such as stdlib and others.
+
+See: https://github.com/lfortran/lfortran/issues/3280
+
+__Difficulty:__ intermediate, 350 hours
+
+__Mentors:__ Ondřej Čertík ([@certik](https://github.com/certik))
 
 ## Implementation of features on the ASR and LLVM level
 
