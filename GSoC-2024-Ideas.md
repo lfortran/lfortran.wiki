@@ -23,7 +23,7 @@ Potential mentors:
 * Gagandeep Singh
 * Rohit Goswami
 * Thirumalai Shaktivel
-* Smit Lunagariya
+* Ubaid
 * Luthfan Lubis
 * Pranav Goswami
 
