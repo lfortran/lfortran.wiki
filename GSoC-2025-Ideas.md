@@ -31,6 +31,21 @@ Potential mentors:
 
 # High Priority
 
+## Compile any Fortran code
+
+The primary goal is to compile as many codes as possible. We have identified and listed those at [label:code-to-be-compiled](https://github.com/lfortran/lfortran/labels/Code%20to%20be%20Compiled). 
+
+This project aims to pick up a code and get it compiled to ASR, then to LLVM, binary and assure that values align with GFortran.
+
+__Expected outcomes:__ LFortran can compile chosen code.
+
+__Skills preferred:__ Fortran and C++ programming
+
+__Difficulty:__ intermediate/hard, 350 hours
+
+**Mentors** - Pranav Goswami
+
+
 ## Compile benchmarking code written in Fortran with LFortran and improving LFortran's performance on these benchmarks
 
 https://benchmarksgame-team.pages.debian.net/benchmarksgame/fastest/fortran.html contains all the benchmark codes written for various problems such as `n-body`, `sepctral norm`, `mandelbrot`. The workflow would involve first doing bug fixes to compile the code (modifying the input code would be okay) with LFortran and producing correct outputs. Then, improving LFortran to perform better or equivalent to other Fortran compilers such as GFortran.
@@ -55,6 +70,18 @@ Currently LFortran compiles about 60% of all SciPy Fortran packages and can pars
 Being able to compile SciPy with LFortran would make a huge impact on both LFortran and SciPy.
 
 __Expected outcomes:__ LFortran can compile all Fortran code in SciPy.
+
+__Skills preferred:__ Fortran and C++ programming
+
+__Difficulty:__ intermediate, 350 hours
+
+**Mentors** - Ondřej Čertík, Pranav Goswami
+
+## Compiling LAPACK with LFortran
+
+Progressing towards beta we need to compile as much of the LAPACK routines as possible. The goal of this project is to compile LAPACK Fortran codes. It involves implementing the rest of the semantics that is needed to compile the Fortran files with LFortran.
+
+__Expected outcomes:__ LFortran can compile all code in LAPACK.
 
 __Skills preferred:__ Fortran and C++ programming
 
@@ -88,7 +115,7 @@ __Difficulty:__ intermediate, 350 hours
   * ASR -> WASM
 * Performance work
 * GPU offloading
-* Compiling any 3rd party code, such as stdlib and others.
+* Compiling any 3rd party code, such as LAPACK and others.
 
 See: https://github.com/lfortran/lfortran/issues/3280
 
