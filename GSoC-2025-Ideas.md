@@ -27,6 +27,7 @@ Potential mentors:
 * Luthfan Lubis
 * Pranav Goswami
 * Harshita Kalani
+* Gaurav Dhingra
 
 # High Priority
 
