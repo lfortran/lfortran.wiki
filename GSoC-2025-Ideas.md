@@ -1,4 +1,4 @@
-LFortran is participating again in GSoC 2024 under the [Fortran-lang](https://github.com/fortran-lang/webpage/wiki/GSoC-2024-Project-ideas) organizations.
+LFortran is participating again in GSoC 2025 under the [Fortran-lang](https://github.com/fortran-lang/webpage/wiki/GSoC-2025-Project-ideas) organizations.
 
 Below we list developed project ideas listed by priority. The "High Priority" section contains projects that we are especially interested in, as they lie on the critical path to a minimal viable product: make LFortran usable for simpler projects.
 
@@ -26,6 +26,7 @@ Potential mentors:
 * Ubaid
 * Luthfan Lubis
 * Pranav Goswami
+* Harshita Kalani
 
 # High Priority
 
@@ -58,8 +59,7 @@ __Skills preferred:__ Fortran and C++ programming
 
 __Difficulty:__ intermediate, 350 hours
 
-**Mentors** - Ondřej Čertík
-
+**Mentors** - Ondřej Čertík, Pranav Goswami
 
 
 ## Allow running Fortran in the browser
@@ -75,17 +75,6 @@ __Difficulty:__ intermediate, 350 hours
 
 **Mentors** - Ondřej Čertík
 
-## Language Server
-
-This project would be used to first serialize the ASR and then use it within a language server.
-
-__Expected outcomes:__ LFortran can be used as a Fortran language server that can be used in other software such as source code editors and IDEs.
-
-__Skills preferred:__ Fortran and C++ programming
-
-__Difficulty:__ intermediate, 350 hours
-
-__Mentors:__ Ondřej Čertík ([@certik](https://github.com/certik))
 
 ## Other High Priority Ideas
 
@@ -125,6 +114,129 @@ __Mentors:__
 Ondrej Certik ([@certik](https://github.com/certik))
 
 # Medium Priority
+
+## Language Server Enhancements for LFortran
+
+As part of the **STF grant**, we have made significant progress on the **Language Server** for LFortran. However, several key improvements and additional functionalities are still required to enhance its capabilities. The majority of the implementation resides in the [lfortran-lsp](https://github.com/lfortran/lfortran-lsp) repository.
+
+This project aims to:
+
+- Address the remaining tasks outlined in [Issue #6](https://github.com/lfortran/lfortran-lsp/issues/6).
+- Implement additional functionalities to improve the efficiency and usability of the Language Server.
+- Enhance the overall robustness and feature set to better support Fortran development environments.
+
+### Expected Outcomes
+
+By the end of this project, the Language Server should:
+
+- Provide a more comprehensive and reliable development experience for Fortran users.
+- Support additional features that align with modern language server protocols.
+- Improve performance, error handling, and integration with various editors.
+
+__Expected outcomes:__ LFortran can be used as a Fortran language server that can be used in other software such as source code editors and IDEs.
+
+__Skills preferred:__ Fortran and C++ programming
+
+__Difficulty:__ intermediate, 350 hours
+
+__Mentors:__ Ondřej Čertík ([@certik](https://github.com/certik)), Pranav Goswami
+
+## Enhancing OpenMP Support in LFortran
+
+LFortran includes support for **OpenMP pragmas** and **parallelizing `DO CONCURRENT`** loops. The implementation of the **parallel `DO` OpenMP construct** is fully operational and achieves performance comparable to **GFortran**. More details on this can be found in the blog post:  
+📖 [LFortran supports OpenMP pragmas and Do Concurrent](https://lfortran.org/blog/2024/07/lfortran-supports-openmp-pragmas-and-do-concurrent/).
+
+### Project Goals
+
+This project aims to further enhance OpenMP support in LFortran by:
+
+- **Extending the Fortran backend** to support **dumping Fortran code** from the OpenMP pass.
+- **Fixing and implementing features** listed in:  
+  🔗 [OpenMP-related issues](https://github.com/lfortran/lfortran/issues?q=is%3Aissue%20state%3Aopen%20label%3Aopenmp)
+- **Implementing additional OpenMP features** from:  
+  📜 [OpenMP Fortran Reference Card (Version 3.1)](https://www.openmp.org/wp-content/uploads/OpenMP3.1-FortranCard.pdf)
+- **Advancing target offloading support** as outlined in:  
+  🎯 [Target Offloading Discussion](https://github.com/lfortran/lfortran/issues/6076#issuecomment-2610158640)
+
+### Expected Outcomes
+
+By the end of this project, LFortran should:
+
+- Provide an improved **Fortran backend** with OpenMP-aware transformations.
+- Support additional **OpenMP directives and constructs** aligned with the OpenMP standard.
+- Take further steps towards **target offloading**, enabling execution on accelerators.
+
+This project is ideal for contributors interested in **parallel computing**, **compiler optimizations**, and **high-performance computing (HPC)**.
+
+__Skills preferred:__ Fortran and C++ programming
+
+__Difficulty:__ intermediate, 350 hours
+
+__Mentors:__ Ondřej Čertík ([@certik](https://github.com/certik)), Pranav Goswami
+
+## Improving Performance by Enhancing `--fast` Optimization
+
+As we progress towards the **beta release** of LFortran, we aim to ensure that the `--fast` optimization flag is **enabled and effective** for every code and example we compile. Additionally, we seek to **brainstorm and design new optimization passes** to further improve performance.
+
+The primary objectives of this project are:
+
+- **Ensure compatibility**: Get all **integration tests** and **third-party tests** compiled with the `--fast` flag.
+- **Enhance performance**: Investigate and implement optimizations that improve execution speed.
+- **Explore additional optimizations** _(if time permits)_: Design and prototype more optimization passes for LFortran.
+
+By the end of this project, LFortran should:
+
+- Successfully compile and run a **broad set of test cases** with `--fast` enabled.
+- Demonstrate improved **compilation and execution performance**.
+- Have an initial design or implementation for **additional optimization passes**.
+
+This project is ideal for contributors interested in **compiler performance**, **code optimization**, and **high-performance computing (HPC)**. 🚀
+
+
+__Skills preferred:__ Fortran and C++ programming
+
+__Difficulty:__ intermediate, 350 hours
+
+__Mentors:__ Ondřej Čertík ([@certik](https://github.com/certik)), Pranav Goswami
+
+## Enhancing LLVM Debugging Support with `-g` Option
+
+LFortran has an **initial implementation** for debugging **LLVM-generated code** using the `-g` option. However, there are existing **bugs** and **missing functionalities** that need to be addressed to make debugging more reliable and fully functional.
+
+This project aims to:
+
+- **Fix existing bugs** in the `-g` debugging support.
+- **Ensure compatibility** by enabling `-g` across all compiled codes.
+- **Improve debugging features** to enhance the developer experience.
+
+__Skills preferred:__ Fortran and C++ programming
+
+__Difficulty:__ intermediate, 350 hours
+
+__Mentors:__ Ondřej Čertík ([@certik](https://github.com/certik)), Thirumalai Shaktivel
+
+## Enhancing MLIR Backend for LFortran
+
+LFortran has recently introduced an **MLIR backend**, but it is currently in its early stages with **limited functionality**. To fully leverage MLIR’s capabilities, we aim to **expand its feature set** and ensure broader test coverage.
+
+This project aims to:
+
+- **Enhance the existing MLIR backend** by implementing additional features.
+- **Ensure compatibility** by supporting all existing **LFortran tests** with the MLIR backend.
+- **Improve the robustness and efficiency** of the MLIR-based code generation.
+
+By the end of this project, LFortran should:
+
+- Have a **more feature-complete MLIR backend**.
+- Pass **all existing test cases** using MLIR.
+- Improve **compiler modularity** and **support MLIR transformations** for optimization.
+
+__Skills preferred:__ Fortran, MLIR and C++ programming
+
+__Difficulty:__ intermediate, 350 hours
+
+__Mentors:__ Ondřej Čertík ([@certik](https://github.com/certik)), Thirumalai Shaktivel
+
 
 ## Improve x86 code generation
 
