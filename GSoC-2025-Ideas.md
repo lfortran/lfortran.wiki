@@ -1,6 +1,6 @@
 LFortran is participating again in GSoC 2025 under the [Fortran-lang](https://github.com/fortran-lang/webpage/wiki/GSoC-2025-Project-ideas) organizations.
 
-Below we list developed project ideas listed by priority. The "High Priority" section contains projects that we are especially interested in, as they lie on the critical path to a minimal viable product: make LFortran usable for simpler projects.
+Below we list developed project ideas listed by priority. The "High Priority" section contains projects that we are especially interested in, as they lie on the critical path to call LFortran Beta.
 
 However, feel free to propose any project idea that you like to improve [LFortran](https://lfortran.org/), for example by browsing open issues:
 
