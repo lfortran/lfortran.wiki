@@ -106,18 +106,7 @@ __Difficulty:__ intermediate, 350 hours
 
 ## Other High Priority Ideas
 
-* https://github.com/lfortran/lfortran/issues/3279
-* Finish all intrinsic functions
-* Improve these high level language backends:
-  * ASR -> Fortran
-  * ASR -> Python
-  * ASR -> C / C++
-  * ASR -> WASM
-* Performance work
-* GPU offloading
-* Compiling any 3rd party code, such as LAPACK and others.
-
-See: https://github.com/lfortran/lfortran/issues/3280
+* Anything from this list: https://github.com/lfortran/lfortran/issues/3806
 
 __Difficulty:__ intermediate, 350 hours
 
