@@ -134,7 +134,7 @@ Ondrej Certik ([@certik](https://github.com/certik))
 
 ## Language Server Enhancements for LFortran
 
-As part of the **STF grant**, we have made significant progress on the **Language Server** for LFortran. However, several key improvements and additional functionalities are still required to enhance its capabilities. The majority of the implementation resides in the [lfortran-lsp](https://github.com/lfortran/lfortran-lsp) repository.
+As part of the **STF grant**, we have implemented an initial **Language Server** for LFortran. However, several key improvements and additional functionalities are still required to enhance its capabilities. The majority of the implementation resides in the [lfortran-lsp](https://github.com/lfortran/lfortran-lsp) repository and in LFortran itself.
 
 This project aims to:
 
