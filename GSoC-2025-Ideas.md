@@ -35,7 +35,7 @@ Potential mentors:
 
 The primary goal is to compile as many codes as possible. We have identified and listed those at [label:code-to-be-compiled](https://github.com/lfortran/lfortran/labels/Code%20to%20be%20Compiled). 
 
-This project aims to pick up a code and get it compiled to ASR, then to LLVM, binary and assure that values align with GFortran.
+This project aims to pick up a code and get it compiled to ASR, then to LLVM, binary and assure that values align with GFortran (or other Fortran compilers). We can have several of these projects at the same time.
 
 __Expected outcomes:__ LFortran can compile chosen code.
 
