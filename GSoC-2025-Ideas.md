@@ -313,11 +313,9 @@ Ondrej Certik ([@certik](https://github.com/certik)),
 
 ## Roundtrip Parser
 
-Modify one of the following Fortran parsers as a roundtrip parser, which can recreate the original source code by fully capturing formatting data (case-sensitive variable names, whitespace, comments, etc.) alongside the syntactically essential content. The goal would be to develop code that both LFortran and Flint could use.
+Modify the LFortran parser as a roundtrip parser, which can recreate the original source code by fully capturing formatting data (case-sensitive variable names, whitespace, comments, etc.) alongside the syntactically essential content. For performance reasons this mode might need to be optional.
 
 - [LFortran](https://lfortran.org/)
-- [Flint](https://github.com/marshallward/flint/)
 
 __Mentors:__
 Ondrej Certik ([@certik](https://github.com/certik)),
-Marshall Ward ([@marshallward](https://github.com/marshallward))
