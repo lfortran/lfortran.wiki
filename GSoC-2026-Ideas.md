@@ -20,13 +20,14 @@ Here are a few projects for inspiration. You are welcome to propose your own ide
 Potential mentors:
 
 * Ondřej Čertík
+* Pranav Goswami
+* Harshita Kalani
+* Assem Medhat
 * Gagandeep Singh
 * Rohit Goswami
 * Thirumalai Shaktivel
 * Ubaid
 * Luthfan Lubis
-* Pranav Goswami
-* Harshita Kalani
 * Gaurav Dhingra
 
 # High Priority
@@ -45,6 +46,29 @@ __Difficulty:__ intermediate/hard, 350 hours
 
 **Mentors** - Pranav Goswami
 
+## Compile Fiats using LFortran
+
+Currently LFortran compiles 5% of Fiats. Fiats: Functional inference and training for surrogates. It is a deep learning library for use in high-performance computing applications in modern Fortran.
+
+__Expected outcomes:__ LFortran can compile Fiats code.
+
+__Skills preferred:__ Fortran and C++ programming
+
+__Difficulty:__ intermediate/hard, 350 hours
+
+**Mentors** - Pranav Goswami
+
+## Compile `neural-fortran` using LFortran
+
+Currently LFortran compiles 14% of `neural-fortran`. It is a parallel framework for deep learning. 
+
+__Expected outcomes:__ LFortran can compile `neural-fortran` code.
+
+__Skills preferred:__ Fortran and C++ programming
+
+__Difficulty:__ intermediate/hard, 350 hours
+
+**Mentors** - Pranav Goswami
 
 ## Compile benchmarking code written in Fortran with LFortran and improving LFortran's performance on these benchmarks
 
@@ -60,35 +84,6 @@ __Skills preferred:__ Fortran and C++ programming
 __Difficulty:__ intermediate/hard, 350 hours
 
 **Mentors** - Gagandeep Singh (Github - [@czgdp1807](https://github.com/czgdp1807))
-
-
-
-## Compiling SciPy with LFortran
-
-Currently LFortran compiles about 60% of all SciPy Fortran packages and can parse all the Fortran source code in SciPy. The goal of this project is to compile the rest of them. This project involves implementing the rest of the semantics that is needed to compile the Fortran files with LFortran.
-
-Being able to compile SciPy with LFortran would make a huge impact on both LFortran and SciPy.
-
-__Expected outcomes:__ LFortran can compile all Fortran code in SciPy.
-
-__Skills preferred:__ Fortran and C++ programming
-
-__Difficulty:__ intermediate, 350 hours
-
-**Mentors** - Ondřej Čertík, Pranav Goswami
-
-## Compiling LAPACK with LFortran
-
-Progressing towards beta we need to compile as much of the LAPACK routines as possible. The goal of this project is to compile LAPACK Fortran codes. It involves implementing the rest of the semantics that is needed to compile the Fortran files with LFortran.
-
-__Expected outcomes:__ LFortran can compile all code in LAPACK.
-
-__Skills preferred:__ Fortran and C++ programming
-
-__Difficulty:__ intermediate, 350 hours
-
-**Mentors** - Ondřej Čertík, Pranav Goswami
-
 
 ## Allow running Fortran in the browser
 
@@ -132,6 +127,16 @@ Ondrej Certik ([@certik](https://github.com/certik))
 
 # Medium Priority
 
+## Implement C API for generating LLVM & WASM code
+
+Setup a C API to replace LLVM C APIs that generates equivalent LLVM code and later can be expanded to WASM by taking the final ASR as the input. 
+
+__Expected outcomes:__ A C API used in LLVM backend of LFortran.
+
+__Difficulty:__ intermediate, 350 hours
+
+__Mentors:__ Ondřej Čertík ([@certik](https://github.com/certik))
+
 ## Language Server Enhancements for LFortran
 
 As part of the **STF grant**, we have implemented an initial **Language Server** for LFortran. However, several key improvements and additional functionalities are still required to enhance its capabilities. The majority of the implementation resides in the [lfortran-lsp](https://github.com/lfortran/lfortran-lsp) repository and in LFortran itself.
@@ -151,39 +156,6 @@ By the end of this project, the Language Server should:
 - Improve performance, error handling, and integration with various editors.
 
 __Expected outcomes:__ LFortran can be used as a Fortran language server that can be used in other software such as source code editors and IDEs.
-
-__Skills preferred:__ Fortran and C++ programming
-
-__Difficulty:__ intermediate, 350 hours
-
-__Mentors:__ Ondřej Čertík ([@certik](https://github.com/certik)), Pranav Goswami
-
-## Enhancing OpenMP Support in LFortran
-
-LFortran includes support for **OpenMP pragmas** and **parallelizing `DO CONCURRENT`** loops. The implementation of the **parallel `DO` OpenMP construct** is fully operational and achieves performance comparable to **GFortran**. More details on this can be found in the blog post:  
-📖 [LFortran supports OpenMP pragmas and Do Concurrent](https://lfortran.org/blog/2024/07/lfortran-supports-openmp-pragmas-and-do-concurrent/).
-
-### Project Goals
-
-This project aims to further enhance OpenMP support in LFortran by:
-
-- **Extending the Fortran backend** to support **dumping Fortran code** from the OpenMP pass.
-- **Fixing and implementing features** listed in:  
-  🔗 [OpenMP-related issues](https://github.com/lfortran/lfortran/issues?q=is%3Aissue%20state%3Aopen%20label%3Aopenmp)
-- **Implementing additional OpenMP features** from:  
-  📜 [OpenMP Fortran Reference Card (Version 3.1)](https://www.openmp.org/wp-content/uploads/OpenMP3.1-FortranCard.pdf)
-- **Advancing target offloading support** as outlined in:  
-  🎯 [Target Offloading Discussion](https://github.com/lfortran/lfortran/issues/6076#issuecomment-2610158640)
-
-### Expected Outcomes
-
-By the end of this project, LFortran should:
-
-- Provide an improved **Fortran backend** with OpenMP-aware transformations.
-- Support additional **OpenMP directives and constructs** aligned with the OpenMP standard.
-- Take further steps towards **target offloading**, enabling execution on accelerators.
-
-This project is ideal for contributors interested in **parallel computing**, **compiler optimizations**, and **high-performance computing (HPC)**.
 
 __Skills preferred:__ Fortran and C++ programming
 
