@@ -137,6 +137,16 @@ __Difficulty:__ intermediate, 350 hours
 
 __Mentors:__ Ondřej Čertík ([@certik](https://github.com/certik))
 
+## Enhance Fortran Backend
+
+LFortran has `fortran` as one of its primary backend. The goal is to get the Fortran backend working with all Fortran code and third party packages.
+
+__Expected outcomes:__ Every code LFortran compiles should compile with `--show-fortran`
+
+__Difficulty:__ intermediate, 350 hours
+
+__Mentors:__ Pranav Goswami
+
 ## Language Server Enhancements for LFortran
 
 As part of the **STF grant**, we have implemented an initial **Language Server** for LFortran. However, several key improvements and additional functionalities are still required to enhance its capabilities. The majority of the implementation resides in the [lfortran-lsp](https://github.com/lfortran/lfortran-lsp) repository and in LFortran itself.
