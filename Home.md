@@ -2,6 +2,10 @@
 
 ## GSoC
 
+[[GSoC 2026 Ideas]]
+
+### 2025
+
 [[GSoC 2025 Ideas]]
 
 ### 2024
