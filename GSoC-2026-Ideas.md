@@ -23,12 +23,7 @@ Potential mentors:
 * Pranav Goswami
 * Harshita Kalani
 * Assem Medhat
-* Gagandeep Singh
-* Rohit Goswami
-* Thirumalai Shaktivel
-* Ubaid
-* Luthfan Lubis
-* Gaurav Dhingra
+* Jinang
 
 # High Priority
 
