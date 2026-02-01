@@ -78,7 +78,7 @@ __Skills preferred:__ Fortran and C++ programming
 
 __Difficulty:__ intermediate/hard, 350 hours
 
-**Mentors** - Gagandeep Singh (Github - [@czgdp1807](https://github.com/czgdp1807))
+**Mentors** - Ondřej Čertík
 
 ## Allow running Fortran in the browser
 
