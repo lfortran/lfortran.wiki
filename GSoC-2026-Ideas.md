@@ -229,7 +229,7 @@ __Skills preferred:__ Fortran, MLIR and C++ programming
 
 __Difficulty:__ intermediate, 350 hours
 
-__Mentors:__ Ondřej Čertík ([@certik](https://github.com/certik)), Thirumalai Shaktivel
+__Mentors:__ Ondřej Čertík ([@certik](https://github.com/certik))
 
 
 ## Improve x86 code generation
