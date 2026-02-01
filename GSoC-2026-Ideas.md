@@ -243,19 +243,6 @@ If you have any questions, please do not hesitate to ask, we can discuss or prov
 __Mentors:__
 Ondrej Certik ([@certik](https://github.com/certik))
 
-## Parser + ASR (for F2PY)
-Enhance the frontend parser to allow for more generic extensions and keywords. In particular, parsing the `pyf` or signature file format consumed by F2PY. This would mean that SciPy can be directly transformed to the ASR representation without a fixed form parser. 
-
-This also involves adding nodes to the ASR itself.
-
-*Difficulty*: intermediate, 350 hours
-
-__Expected outcomes:__ LFortran's ASR is improved such that it can parse the `pyf` format consumed by F2PY.
-
-__Skills preferred:__ Fortran and C++ programming
-
-__Mentors:__ Rohit Goswami ([@HaoZeke](https://github.com/HaoZeke))
-
 # Low Priority
 
 ## Automatic Fortran to Python wrapping
