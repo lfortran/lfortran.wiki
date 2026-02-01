@@ -207,7 +207,7 @@ __Skills preferred:__ Fortran and C++ programming
 
 __Difficulty:__ intermediate, 350 hours
 
-__Mentors:__ Ondřej Čertík ([@certik](https://github.com/certik)), Thirumalai Shaktivel
+__Mentors:__ Ondřej Čertík ([@certik](https://github.com/certik))
 
 ## Enhancing MLIR Backend for LFortran
 
