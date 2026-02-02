@@ -39,7 +39,7 @@ __Skills preferred:__ Fortran and C++ programming
 
 __Difficulty:__ intermediate/hard, 350 hours
 
-**Mentors** - Pranav Goswami
+**Mentors** - Pranav Goswami, [Assem Medhat](github.com/assem2002)
 
 ## Compile Fiats using LFortran
 
@@ -51,7 +51,7 @@ __Skills preferred:__ Fortran and C++ programming
 
 __Difficulty:__ intermediate/hard, 350 hours
 
-**Mentors** - Pranav Goswami
+**Mentors** - Pranav Goswami, [Assem Medhat](github.com/assem2002)
 
 ## Compile `neural-fortran` using LFortran
 
@@ -91,7 +91,7 @@ __Skills preferred:__ Fortran and C++ programming
 
 __Difficulty:__ intermediate, 350 hours
 
-**Mentors** - Ondřej Čertík
+**Mentors** - Ondřej Čertík, [Assem Medhat](github.com/assem2002)
 
 
 ## Other High Priority Ideas
@@ -130,7 +130,7 @@ __Expected outcomes:__ A C API used in LLVM backend of LFortran.
 
 __Difficulty:__ intermediate, 350 hours
 
-__Mentors:__ Ondřej Čertík ([@certik](https://github.com/certik))
+__Mentors:__ Ondřej Čertík ([@certik](https://github.com/certik)), [Assem Medhat](github.com/assem2002)
 
 ## Enhance Fortran Backend
 
@@ -207,7 +207,7 @@ __Skills preferred:__ Fortran and C++ programming
 
 __Difficulty:__ intermediate, 350 hours
 
-__Mentors:__ Ondřej Čertík ([@certik](https://github.com/certik))
+__Mentors:__ Ondřej Čertík ([@certik](https://github.com/certik)), [Assem Medhat](github.com/assem2002)
 
 ## Enhancing MLIR Backend for LFortran
 
