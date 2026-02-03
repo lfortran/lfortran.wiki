@@ -39,7 +39,7 @@ __Skills preferred:__ Fortran and C++ programming
 
 __Difficulty:__ intermediate/hard, 350 hours
 
-**Mentors** - Pranav Goswami, [Assem Medhat](github.com/assem2002)
+**Mentors** - Pranav Goswami, [Assem Medhat](github.com/assem2002), [Harshita Kalani](github.com/HarshitaKalani)
 
 ## Compile Fiats using LFortran
 
@@ -51,7 +51,7 @@ __Skills preferred:__ Fortran and C++ programming
 
 __Difficulty:__ intermediate/hard, 350 hours
 
-**Mentors** - Pranav Goswami, [Assem Medhat](github.com/assem2002)
+**Mentors** - Pranav Goswami, [Assem Medhat](github.com/assem2002), [Harshita Kalani](github.com/HarshitaKalani)
 
 ## Compile `neural-fortran` using LFortran
 
@@ -63,7 +63,7 @@ __Skills preferred:__ Fortran and C++ programming
 
 __Difficulty:__ intermediate/hard, 350 hours
 
-**Mentors** - Pranav Goswami
+**Mentors** - Pranav Goswami, [Harshita Kalani](github.com/HarshitaKalani)
 
 ## Compile benchmarking code written in Fortran with LFortran and improving LFortran's performance on these benchmarks
 
@@ -78,7 +78,7 @@ __Skills preferred:__ Fortran and C++ programming
 
 __Difficulty:__ intermediate/hard, 350 hours
 
-**Mentors** - Ondřej Čertík
+**Mentors** - Ondřej Čertík, [Harshita Kalani](github.com/HarshitaKalani)
 
 ## Allow running Fortran in the browser
 
@@ -118,7 +118,7 @@ List of resources for more information and background:
 If you have any questions, please do not hesitate to ask, we can discuss or provide more details.
 
 __Mentors:__
-Ondrej Certik ([@certik](https://github.com/certik))
+Ondrej Certik ([@certik](https://github.com/certik)), [Harshita Kalani](github.com/HarshitaKalani)
 
 # Medium Priority
 
@@ -140,7 +140,7 @@ __Expected outcomes:__ Every code LFortran compiles should compile with `--show-
 
 __Difficulty:__ intermediate, 350 hours
 
-__Mentors:__ Pranav Goswami
+__Mentors:__ Pranav Goswami, [Harshita Kalani](github.com/HarshitaKalani)
 
 ## Language Server Enhancements for LFortran
 
@@ -191,7 +191,7 @@ __Skills preferred:__ Fortran and C++ programming
 
 __Difficulty:__ intermediate, 350 hours
 
-__Mentors:__ Ondřej Čertík ([@certik](https://github.com/certik)), Pranav Goswami
+__Mentors:__ Ondřej Čertík ([@certik](https://github.com/certik)), Pranav Goswami, [Harshita Kalani](github.com/HarshitaKalani)
 
 ## Enhancing LLVM Debugging Support with `-g` Option
 
@@ -253,7 +253,7 @@ __Related issues:__
 - [lfortran#133](https://gitlab.com/lfortran/lfortran/-/issues/133): Automatic wrappers Fortran -> Python
 
 __Mentors:__
-Ondrej Certik ([@certik](https://github.com/certik)),
+Ondrej Certik ([@certik](https://github.com/certik)), [Harshita Kalani](github.com/HarshitaKalani)
 
 
 ## Finish the automatic formatter (lfortran fmt)
