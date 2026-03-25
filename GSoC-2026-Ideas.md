@@ -1,4 +1,4 @@
-LFortran is participating again in GSoC 2026 under the [Fortran-lang](https://github.com/fortran-lang/webpage/wiki/GSoC-2025-Project-ideas) organizations.
+LFortran is participating again in GSoC 2026 under the [Fortran-lang](https://github.com/fortran-lang/webpage/wiki/GSoC-2026-Project-ideas) organizations.
 
 Below we list developed project ideas listed by priority. The "High Priority" section contains projects that we are especially interested in, as they lie on the critical path to call LFortran Beta.
 
